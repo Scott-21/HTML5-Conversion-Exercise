@@ -1,0 +1,22 @@
+aside {
+    float: right;
+}
+header {
+    background-color: aquamarine;
+    text-align: center;
+}
+img {
+    float: right;
+}
+nav {
+    text-align: center;
+    background-color: rgb(173, 173, 236);
+}
+aside {
+    background-color: paleturquoise;
+    clear: right;
+}
+footer {
+    border: 5px solid black;
+    clear: right;
+}
