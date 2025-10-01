@@ -2,21 +2,34 @@ aside {
     float: right;
 }
 header {
-    background-color: aquamarine;
+    background-color: aqua;
     text-align: center;
+    border: 3px solid aquamarine;
 }
 img {
     float: right;
+    width: 300px;
+    border: 3px solid rgb(14, 133, 93);
 }
 nav {
     text-align: center;
     background-color: rgb(173, 173, 236);
+    border: 3px solid aquamarine;
 }
 aside {
-    background-color: paleturquoise;
+    background-color: rgb(159, 216, 216);
     clear: right;
+    width: 300px;
+    border: 3px solid rgb(14, 133, 93);
 }
 footer {
-    border: 5px solid black;
+    border: 5px solid aquamarine;
     clear: right;
+}
+body {
+    background-color: rgb(159, 159, 194);
+}
+section {
+    border: 3px solid rgb(14, 133, 93);
+    height: 317px;
 }
